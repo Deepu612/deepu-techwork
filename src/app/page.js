@@ -210,7 +210,7 @@ export default function Home() {
 
           {/* Bottom Bar */}
           <div className="pt-8 border-t border-slate-800/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium tracking-wider uppercase">
-            <p>© {new Date().getFullYear()} CodeCraft. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} DeepuTechwork. All rights reserved.</p>
             <div className="flex gap-8">
               <a href="#" className="hover:text-white transition">Privacy Policy</a>
               <a href="#" className="hover:text-white transition">Terms of Service</a>
